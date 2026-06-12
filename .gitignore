@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ruff_cache/
+
+# Experiment outputs (curated figures are committed under docs/figures/)
+results/
+
+# OS
+.DS_Store

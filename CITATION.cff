@@ -1,0 +1,37 @@
+# YAML 1.2
+# Citation File Format — https://citation-file-format.github.io/
+---
+cff-version: 1.2.0
+title: "Speculative Mechatronics: commitment policies, cable-driven feed cabins, and electromechanical coupling on a classroom-scale embodied AI testbed"
+message: >-
+  If you reference this work in academic writing, please cite it as below.
+type: software
+authors:
+  - family-names: kingcode
+    alias: Hollis36
+    affiliation: >-
+      State Key Laboratory of Electromechanical Integrated Manufacturing of
+      High-performance Electronic Equipment, School of Electro-Mechanical
+      Engineering, Xidian University, Xi'an, Shaanxi 710071, China
+abstract: >-
+  A research codebase that instantiates one control-theoretic idea three
+  times on a single MacBook-scale testbed: cheap-and-fast in the foreground,
+  expensive-and-precise in the background. Layer 1 (cognition) studies
+  irreversibility-aware commitment policies for physical robot actions under
+  measured LLM latency, producing latency-versus-erroneous-commitment Pareto
+  frontiers. Layer 2 (structure) simulates a FAST-style six-cable parallel
+  feed cabin with positive-tension allocation by quadratic programming and a
+  Stewart-platform fine-correction stage. Layer 3 (electromechanical
+  coupling) maps block-placement errors to phased-array gain degradation and
+  closes the loop with re-grasp compensation, miniaturizing the structural
+  displacement field to electromagnetic performance coupling thesis for the
+  classroom.
+keywords:
+  - electromechanical coupling
+  - cable-driven parallel robot
+  - vision-language-action
+  - speculative execution
+  - commitment policies
+  - Newton physics engine
+license: MIT
+repository-code: "https://github.com/Hollis36/speculative-mechatronics"

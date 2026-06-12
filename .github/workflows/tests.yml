@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unit-tests:
+    # Runs the newton-free subset: core text/telemetry/VLA-parser modules plus
+    # the full cognition (commitment policies), cdpr (tension allocation), and
+    # emcoupling (array factor) layers. The physics-engine tests need a local
+    # Newton clone and run via `make test` on developer machines.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync dependencies
+        run: uv sync --extra dev
+
+      - name: Lint
+        run: uv run ruff check specmech/ experiments/
+
+      - name: Run newton-free test subset
+        run: make test-ci

@@ -1,0 +1,33 @@
+[project]
+name = "specmech"
+version = "0.1.0"
+description = "Speculative mechatronics: commitment policies, cable-driven feed cabins, and electromechanical coupling on a classroom-scale embodied AI testbed"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+authors = [{ name = "Hollis36" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# The Newton physics engine is pre-release and not on PyPI; the Makefile
+# injects a sibling clone via `uv run --with "newton[sim] @ ../newton"`.
+dev = ["ruff>=0.4"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.setuptools.packages.find]
+include = ["specmech*"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
