@@ -1,0 +1,169 @@
+{"_provenance": {"generator": "experiments/build_transcripts.py", "seed": 20260612, "date": "2026-06-12", "ground_truth": "specmech.core.vla._keyword_fallback run on the CLEAN text of each row (proxy for the LLM verdict; no human re-labelling)", "counts": {"voice_fuzzy_tests": 17, "vla_parser_tests": 22, "demo_template_clean": 45, "demo_template_noisy": 84}, "deduplicated_rows": 5}}
+{"text": "peter", "expected_action": "unknown", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "ride", "expected_action": "unknown", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "flower", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "voice_fuzzy_tests"}
+{"text": "peter ride", "expected_action": "pick", "expected_colors": ["red"], "source": "voice_fuzzy_tests"}
+{"text": "peter the grain block", "expected_action": "pick", "expected_colors": ["green"], "source": "voice_fuzzy_tests"}
+{"text": "pick um red", "expected_action": "pick", "expected_colors": ["red"], "source": "voice_fuzzy_tests"}
+{"text": "uh stack red green", "expected_action": "stack", "expected_colors": ["red", "green"], "source": "voice_fuzzy_tests"}
+{"text": "like pick red", "expected_action": "pick", "expected_colors": ["red"], "source": "voice_fuzzy_tests"}
+{"text": "um like pick uh red", "expected_action": "pick", "expected_colors": ["red"], "source": "voice_fuzzy_tests"}
+{"text": "stac", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "voice_fuzzy_tests"}
+{"text": "ride!", "expected_action": "unknown", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "PETER", "expected_action": "unknown", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "drive left", "expected_action": "drive", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "drive right", "expected_action": "drive", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "lift the green block", "expected_action": "pick", "expected_colors": ["green"], "source": "voice_fuzzy_tests"}
+{"text": "the rate block", "expected_action": "unknown", "expected_colors": [], "source": "voice_fuzzy_tests"}
+{"text": "staaack the bloo", "expected_action": "stack", "expected_colors": ["blue"], "source": "voice_fuzzy_tests"}
+{"text": "pick up the red block", "expected_action": "pick", "expected_colors": ["red"], "source": "vla_parser_tests"}
+{"text": "build a tower", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "vla_parser_tests"}
+{"text": "stack red and blue", "expected_action": "stack", "expected_colors": ["red", "blue"], "source": "vla_parser_tests"}
+{"text": "put it on the left", "expected_action": "place", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "put it on the right", "expected_action": "place", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "drive to the blue block", "expected_action": "drive", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "go home", "expected_action": "home", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "reset", "expected_action": "home", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "sdfjklsdfjkl", "expected_action": "unknown", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "wave", "expected_action": "wave", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "say hi", "expected_action": "wave", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "please wave at us", "expected_action": "wave", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "point at something", "expected_action": "point", "expected_colors": ["left"], "source": "vla_parser_tests"}
+{"text": "point right", "expected_action": "point", "expected_colors": ["right"], "source": "vla_parser_tests"}
+{"text": "point at the audience", "expected_action": "point", "expected_colors": ["audience"], "source": "vla_parser_tests"}
+{"text": "take a bow", "expected_action": "bow", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "dance for us", "expected_action": "dance", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "拿起红色方块", "expected_action": "pick", "expected_colors": ["red"], "source": "vla_parser_tests"}
+{"text": "搭一个塔", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "vla_parser_tests"}
+{"text": "把蓝色方块放到左边", "expected_action": "place", "expected_colors": ["blue"], "source": "vla_parser_tests"}
+{"text": "往右走", "expected_action": "drive", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "回位", "expected_action": "home", "expected_colors": [], "source": "vla_parser_tests"}
+{"text": "build a tower from blue green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_clean"}
+{"text": "bilt a power from blue green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "build a flower from glue green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "build a tower from green yellow and blue", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_clean"}
+{"text": "bill a flower from green fellow and blue", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "build a tower from green yelp and below", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "drive forward", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "drive to the red cube", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "drive to the head cube", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "drive to the ride cube", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "drop it back", "expected_action": "place", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "drop it right", "expected_action": "place", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "go homes", "expected_action": "home", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go own", "expected_action": "home", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the green block", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "go to the clean brick", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the green brick", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the red block", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "go to the head block", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the red boxes", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the yellow block", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "go to the mellow blocks", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "go to the yellow box", "expected_action": "drive", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "grab the green cube", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "grab the grain cube", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "grabbed the green cube", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "grab the red cube", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "grab the read cube", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "grabbed the red cube", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "lift the blue block", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_clean"}
+{"text": "lift the blue blocks", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "lift the blue cubes", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "lift the greens block", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "lift the queen cubes", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "lift the red block", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "lift the red blocks", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "lift the red brick", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "lift the yellow block", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "lift the hello boxes", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "lift the yellow brick", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "move back", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "move right", "expected_action": "drive", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "pick blue", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_clean"}
+{"text": "pick true", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "taker flu", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "pick green", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "beak green", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "pete green", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "pick red", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "pick rate", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "pick read", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "pick yellow", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "pick yall", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "pick yell", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "pick up the green block", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "beak up the clean cube", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "lift up the green block", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "pick up the rate block", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "pick up the ready brick", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "place green", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "place crane", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "placed clean", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "place red", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "plates red", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "plays read", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "place yellow", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "place hello", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "plays yelp", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "place the green block right", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "place the grin block right", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "plays the green block right", "expected_action": "place", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "place the red block left", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "place the ready blocks left", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "place the ready brick left", "expected_action": "place", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "place the yellow block forward", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "place the yellow box forward", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "plays the yellow block forward", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "place the yellow block right", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "place the fellow block right", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "plates the yelp block right", "expected_action": "place", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "put it on the back", "expected_action": "place", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "drop it on the back", "expected_action": "place", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "putt it on the back", "expected_action": "place", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "put it on the forward", "expected_action": "place", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "dropped it on the forward", "expected_action": "place", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "putt it on the forward", "expected_action": "place", "expected_colors": [], "source": "demo_template_noisy"}
+{"text": "reset the scene", "expected_action": "place", "expected_colors": [], "source": "demo_template_clean"}
+{"text": "stack blue and green", "expected_action": "stack", "expected_colors": ["green", "blue"], "source": "demo_template_clean"}
+{"text": "stack blue and scream", "expected_action": "stack", "expected_colors": ["green", "blue"], "source": "demo_template_noisy"}
+{"text": "star below and green", "expected_action": "stack", "expected_colors": ["green", "blue"], "source": "demo_template_noisy"}
+{"text": "stack blue green and red", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "demo_template_clean"}
+{"text": "stack true green and rad", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "demo_template_noisy"}
+{"text": "stocks blue green and rate", "expected_action": "stack", "expected_colors": ["red", "green", "blue"], "source": "demo_template_noisy"}
+{"text": "stack blue green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_clean"}
+{"text": "stack blew green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stacked blue green and yellow", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack green and yellow", "expected_action": "stack", "expected_colors": ["green", "yellow"], "source": "demo_template_clean"}
+{"text": "stack green and mellow", "expected_action": "stack", "expected_colors": ["green", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack grin and yellow", "expected_action": "stack", "expected_colors": ["green", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack green red", "expected_action": "stack", "expected_colors": ["red", "green"], "source": "demo_template_clean"}
+{"text": "stack queen red", "expected_action": "stack", "expected_colors": ["red", "green"], "source": "demo_template_noisy"}
+{"text": "start green rad", "expected_action": "stack", "expected_colors": ["red", "green"], "source": "demo_template_noisy"}
+{"text": "stack red yellow", "expected_action": "stack", "expected_colors": ["red", "yellow"], "source": "demo_template_clean"}
+{"text": "star red yellow", "expected_action": "stack", "expected_colors": ["red", "yellow"], "source": "demo_template_noisy"}
+{"text": "tack red fellow", "expected_action": "stack", "expected_colors": ["red", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yellow and blue", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_clean"}
+{"text": "stack yellow and blew", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stick mellow and true", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yellow blue", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_clean"}
+{"text": "stack yellow glue", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yelp blue", "expected_action": "stack", "expected_colors": ["blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yellow blue and green", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_clean"}
+{"text": "stack hello blue and queen", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yellow below and clean", "expected_action": "stack", "expected_colors": ["green", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "stack yellow red and blue", "expected_action": "stack", "expected_colors": ["red", "blue", "yellow"], "source": "demo_template_clean"}
+{"text": "stark fellow red and blue", "expected_action": "stack", "expected_colors": ["red", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "tar hello red and flu", "expected_action": "stack", "expected_colors": ["red", "blue", "yellow"], "source": "demo_template_noisy"}
+{"text": "take the blue one", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_clean"}
+{"text": "take the below one", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "take the true one", "expected_action": "pick", "expected_colors": ["blue"], "source": "demo_template_noisy"}
+{"text": "take the green one", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_clean"}
+{"text": "take the crane one", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "take the grin one", "expected_action": "pick", "expected_colors": ["green"], "source": "demo_template_noisy"}
+{"text": "take the red one", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_clean"}
+{"text": "take the dread one", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "take the reddit one", "expected_action": "pick", "expected_colors": ["red"], "source": "demo_template_noisy"}
+{"text": "take the yellow one", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_clean"}
+{"text": "take the mellow one", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
+{"text": "take the yelp one", "expected_action": "pick", "expected_colors": ["yellow"], "source": "demo_template_noisy"}
