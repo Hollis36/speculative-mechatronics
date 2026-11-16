@@ -13,11 +13,6 @@ from placement error to array gain.
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-*State Key Laboratory of Electromechanical Integrated Manufacturing of
-High-performance Electronic Equipment,
-School of Electro-Mechanical Engineering, Xidian University,
-Xi'an, Shaanxi 710071, China*
-
 </div>
 
 ---

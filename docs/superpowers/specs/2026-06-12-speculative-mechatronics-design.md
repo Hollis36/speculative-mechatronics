@@ -7,10 +7,8 @@ Status: approved (user-amended scope: complete project, lab identity)
 
 Public repository `Hollis36/speculative-mechatronics`, English README.
 Research fork of `newton-vla-demo` (which stays frozen as the teaching
-demo). Developed at the **State Key Laboratory of Electromechanical
-Integrated Manufacturing of High-performance Electronic Equipment, School
-of Electro-Mechanical Engineering, Xidian University** — and built to
-showcase the lab's signature thesis: *mechanical structure determines
+demo). Built to
+showcase one thesis: *mechanical structure determines
 electromagnetic performance, and the two fields must be designed as one
 coupled system* (Duan's electromechanical coupling programme).
 
