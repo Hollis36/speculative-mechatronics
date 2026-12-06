@@ -35,7 +35,7 @@ much to commit before the slow stage reports back.**
 | 2 — structure | 6-cable parallel drive | Stewart fine stage | residual pose error |
 | 3 — EM coupling | arm placement (mm errors) | re-grasp compensation | array gain loss |
 
-This is the lab's electromechanical-coupling programme in miniature: layer 2
+This is an electromechanical-coupling programme in miniature: layer 2
 is the structural side (the FAST feed-support architecture), layer 3 couples
 the structural displacement field to electromagnetic performance, and
 layer 1 asks the same coarse-to-fine question about cognition itself.
@@ -164,7 +164,7 @@ This repository is a research fork of
 as a teaching artefact; the infrastructure it validated (60 fps Newton
 XPBD loop, hybrid preflight+LLM pipeline, telemetry, 49-template command
 vocabulary) was ported here as `specmech.core` and turned into research
-instruments. Related-work anchors for layer 3 are the lab's programme:
+instruments. Related-work anchors for layer 3 are
 position-error phased-array evaluation
 ([Wang et al., 2016](https://journals.sagepub.com/doi/abs/10.3233/JAE-150170))
 and the electromechanical-coupling monograph (Duan & Zhang, *IEEE Press*,
